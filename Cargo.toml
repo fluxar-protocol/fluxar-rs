@@ -1,0 +1,13 @@
+[package]
+name = "fluxar"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.85"
+description = "FLUXAR protocol — universal async bidirectional messaging (RPC + Streaming + PubSub). Work in progress."
+license = "Apache-2.0"
+repository = "https://github.com/fluxar-protocol/fluxar-rs"
+homepage = "https://github.com/fluxar-protocol/spec"
+documentation = "https://docs.rs/fluxar"
+readme = "README.md"
+keywords = ["protocol", "rpc", "pubsub", "streaming", "async"]
+categories = ["network-programming"]
